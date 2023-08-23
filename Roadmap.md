@@ -4,13 +4,17 @@
 
 * integrate glfw and Diligent Core
 
-* UniEngine Window
+* triangle demo
 
-* Draw Triangle with Diligent Core
+* Frame Graph
 
-* integrate gltf
+* glTF Importer
 
-* draw triangle using gltf
+* Physically based rendering (materialX)
+
+* glTF assets
+
+* ECS
 
 # Version 1.0
 
