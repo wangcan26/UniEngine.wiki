@@ -1,10 +1,10 @@
 # MVP
 
-* project kikoff
+* project kikoff (100%)
 
-* integrate glfw and Diligent Core
+* integrate glfw and Diligent Core (100%)
 
-* triangle demo
+* triangle demo (10%)
 
 * Frame Graph
 
