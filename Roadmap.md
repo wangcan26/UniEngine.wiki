@@ -1,20 +1,22 @@
 # MVP
 
-* project kikoff (100%)
+- [x] project kikoff 
 
-* integrate glfw and Diligent Core (100%)
+- [x] integrate glfw and Diligent Core 
 
-* triangle demo (10%)
+- [x] triangle demo 
 
-* Frame Graph
+- [ ] vertex buffer demo 
 
-* glTF Importer
+- [ ] Frame Graph
 
-* Physically based rendering (materialX)
+- [ ] glTF Importer
 
-* glTF assets
+- [ ] Physically based rendering (materialX)
 
-* ECS
+- [ ] glTF assets
+
+[] ECS
 
 # Version 1.0
 
