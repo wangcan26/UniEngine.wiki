@@ -6,7 +6,7 @@
 
 - [x] triangle demo 
 
-- [ ] vertex buffer demo 
+- [x] vertex buffer demo 
 
 - [ ] Frame Graph
 
