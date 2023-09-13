@@ -1,6 +1,6 @@
 # MVP
 
-- [x] project kikoff 
+- [x] project kikoff [macos]
 
 - [x] integrate glfw and Diligent Core 
 
