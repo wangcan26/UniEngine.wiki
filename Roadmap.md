@@ -8,9 +8,13 @@
 
 - [x] vertex buffer demo 
 
+- [x] Integrate FrameGraph
+
 - [ ] android support 
 
-- [ ] Frame Graph
+- [ ] Mesh & Material
+
+- [ ] Render Passes
 
 - [ ] glTF Importer
 
@@ -18,7 +22,7 @@
 
 - [ ] glTF assets
 
-[] ECS
+- [ ] ECS (Scene Graph)
 
 # Version 1.0
 
